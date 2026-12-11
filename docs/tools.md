@@ -3,8 +3,8 @@
 | 工作 | 工具 | 產出放哪裡 |
 | --- | --- | --- |
 | 雛型 App | Claude Code 在本 repo 開發（Vite + React + TypeScript，手機網頁） | `app/` |
-| App 內的 AI | Gemini API 免費額度（文字、語音、照片同一個模型處理）——待確認 | `app/` |
-| API 金鑰 | 放在伺服器端小函式，不放前端 | `app/` |
+| App 內的 AI | Gemini API（Interactions API，預設 gemini-3.8-flash，可用 GEMINI_MODEL 換）——12/11 決定 | `app/` |
+| API 金鑰 | 只放伺服器端 `app/.env`，不進 git、不進前端 | `app/` |
 | 訪談整理 | 訪談逐字稿貼給 Claude 歸納；痛點由你挑選 | `research/interviews/` |
 | 測試資料與評測 | Claude 產生 20 段虛構口述（你檢查），腳本自動跑漏抓率 | `tests/` |
 | 簡報 | PowerPoint 編輯官方 PPTX 模板；內容草稿在 `slides/outline.md` | `slides/` |

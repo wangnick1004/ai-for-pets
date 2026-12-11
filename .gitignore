@@ -3,3 +3,5 @@ node_modules/
 *.mp4
 *.mov
 .DS_Store
+*.tsbuildinfo
+dist/
