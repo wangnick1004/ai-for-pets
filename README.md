@@ -20,6 +20,8 @@
 | `research/interviews/` | 訪談紀錄（真實資料，你親自做） |
 | `tests/cases/` | 20 筆虛構測試案例與結果 |
 | `app/` | 雛型程式碼（決賽要交 GitHub） |
+| `HANDOFF.md` | 交接：決定、進度、規則 |
+| `graphify-out/` | 專案知識圖譜（`graphify query/explain/section`） |
 
 ## 原則
 - 標【你填】的內容必須來自你自己的訪談或實測，不能由 AI 編造。
