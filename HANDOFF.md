@@ -38,8 +38,10 @@
 - 報名、勾選同意文件、錄旁白、上傳都由使用者本人做。
 
 ## 開工指令
+新 session 請選雲端環境 **ai-for-pets**：開機時會自動安裝 graphify 與 `app/` 的套件，下面前兩行可以跳過。
+
 ```bash
-uv tool install graphifyy          # 一次；.claude/settings.json 的 hook 需要 graphify 在 PATH 上
+uv tool install graphifyy          # 非 ai-for-pets 環境才需要；.claude/settings.json 的 hook 需要 graphify 在 PATH 上
 cd app && npm install && npm test && npm run dev   # 無金鑰即示範模式
 graphify update .                  # 改完程式碼後更新圖譜（不需 API）
 ```
